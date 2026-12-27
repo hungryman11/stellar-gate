@@ -40,8 +40,9 @@ Only after explicit approval to create testnet keypairs:
 
 ### On-chain evidence
 
-- Release tx: _pending testnet run_
-- Refund tx: _pending testnet run_
+- Release tx (250 XLM testnet, SG-2026-001): [`7db060b5e86df14e57172361c4aaade1fdd853d87b05c1dc9140b9e1a64c0a22`](https://stellar.expert/explorer/testnet/tx/7db060b5e86df14e57172361c4aaade1fdd853d87b05c1dc9140b9e1a64c0a22)
+- Refund tx (120 XLM testnet, SG-2026-003): [`7b95fd0622fddff3f424e4adb861e7007025bb739c7e78bf6a31a6f6c0216f9f`](https://stellar.expert/explorer/testnet/tx/7b95fd0622fddff3f424e4adb861e7007025bb739c7e78bf6a31a6f6c0216f9f)
+- Escrow testnet account: `GDMIHTFVJEUBTV4H4Y5K2Z3XXPF46V6WN7GSVWFNTV753J6NDMVNQ6TN` (Friendbot-funded, valueless testnet XLM only)
 - Blocked case: evidenced by audit log + absence of any tx (by design).
 
 ## Architecture
@@ -53,10 +54,10 @@ Only after explicit approval to create testnet keypairs:
 
 ## Submission checklist (Stellar Full Orbit)
 
-- [ ] Isaac approves testnet keypair creation (testnet only, no real funds)
-- [ ] Testnet run: release + refund tx hashes captured, explorer links verified
-- [ ] Public GitHub repo pushed (no secrets; `.env.example` placeholders only)
-- [ ] Live demo deployed (mock mode acceptable for judging; testnet hashes in README)
+- [x] Isaac approves testnet keypair creation (testnet only, no real funds)
+- [x] Testnet run: release + refund tx hashes captured, explorer links verified
+- [x] Public GitHub repo pushed (no secrets; `.env.example` placeholders only)
+- [x] Live demo deployed in testnet mode; testnet hashes in README
 - [ ] DoraHacks BUIDL submitted before 29 Dec 2026 21:00 WAT: repo link, live link, tx hashes, this README's judge script
 - [ ] Optional 2-minute demo video
 - [ ] Only if a prize is won: Didit ID check, W-8BEN, Stellar payout address Isaac controls — within 14 days of notice
