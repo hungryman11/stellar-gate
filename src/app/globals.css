@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-ink text-slate-100 antialiased;
+}
+
+input, select, textarea {
+  @apply w-full rounded-md border border-line bg-panel2 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-accent/60;
+}
+
+label {
+  @apply mb-1 block text-xs font-medium uppercase tracking-wide text-slate-400;
+}
